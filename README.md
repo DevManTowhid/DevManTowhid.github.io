@@ -67,6 +67,20 @@
   </a>
   <img src="https://leetcode-stats-six.vercel.app/api?username=towhidulalam632&theme=tokyonight" alt="LeetCode Details" width="48%" />
 </p>
+
+---
+
+### 🚀 Algorithm & Data Structure Journey
+
+I am actively sharpening my problem-solving skills to build scalable, efficient systems. You can follow my daily progress and review my accepted solutions in my dedicated submissions repository.
+
+<p align="center">
+  <a href="https://github.com/DevManTowhid/My-Leetcode-Submissions">
+    <img src="https://img.shields.io/badge/View_My-LeetCode_Submissions-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode Solutions" />
+  </a>
+</p>
+
+---
 ---
 
 ## 📫 Connect with Me
