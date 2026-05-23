@@ -63,7 +63,7 @@
 ### 💻 LeetCode Stats
 <p align="center">
   <a href="https://leetcode.com/u/DevManTowhid/">
-    <img src="https://leetcard.jacoblin.cool/DevManTowhid?theme=tokyonight" alt="LeetCode Stats" width="48%" />
+    <img src="https://leetcard.jacoblin.cool/towhidulalam632?theme=tokyonight" alt="LeetCode Stats" width="48%" />
   </a>
   <img src="https://leetcode-stats-six.vercel.app/api?username=towhidulalam632&theme=tokyonight" alt="LeetCode Details" width="48%" />
 </p>
