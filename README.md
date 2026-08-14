@@ -23,18 +23,10 @@
 
 | 👁️ | **Computer Vision & ML** | **Autonomous AI & RAG** | **Full-Stack Engineering** | **Mathematical Art & UI** |
 |----|-------------------------|--------------------------|----------------------------|----------------------------|
-| ⚙️ | Few-Shot Defect Segmentation, Transformer Architectures (MAPTNet) | Retrieval-Augmented Generation, Autonomous Support Agents | Scalable Backends, High-Density Aesthetic Interfaces | Parametric Equations, 3D Visualizations, Matrix Math |
+| ⚙️ | Segmentation, Detection, Classification | Retrieval-Augmented Generation, Autonomous Support Agents | Scalable Backends, High-Density Aesthetic Interfaces | Parametric Equations, 3D Visualizations, Matrix Math |
 
 ---
 
-## 🚀 Featured Projects
-
-* **MAPTNet Thesis:** Developing an Enhanced Multiscale Adaptive Prototype Transformer Network with Spectral Gating for few-shot industrial defect segmentation on metal surfaces.
-* **Aero-agent:** A specialized RAG-based aviation communication system leveraging Qdrant vector databases and FastAPI to simulate tactical aviation comms.
-* **TriageAI:** A full-stack autonomous customer support agent integrating n8n orchestration, FastAPI, and robust document chunking/vector search pipelines.
-* **Matrix Lens:** A visual linear algebra web application designed for deep-dive pixel inspection and matrix scaling analysis.
-
----
 
 ## 💻 Tech Stack & Tools
 
@@ -51,38 +43,114 @@
 
 ## 📊 Development Analytics
 
-### 🐙 GitHub Stats
 <p align="center">
-  <!-- Switched to the actively maintained 'github-stats-extended' instance -->
-  <img src="https://github-stats-extended.vercel.app/api?username=DevManTowhid&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevManTowhid&layout=compact&theme=tokyonight" alt="Languages" width="48%" />
-</p>
-<p align="center">
-  <!-- Switched to the official 'demolab' instance (Heroku free tier is dead) -->
-  <img src="https://streak-stats.demolab.com/?user=DevManTowhid&theme=tokyonight" alt="Streak" width="97%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=3&section=header"
+    width="100%"
+  />
 </p>
 
-### 💻 LeetCode Stats
+### 🐙 GitHub
+
 <p align="center">
-  <a href="https://leetcode.com/u/DevManTowhid/">
-    <!-- Switched to reliable Next.js LeetCode endpoints -->
-    <img src="https://leetcode-status.vercel.app/api/card/towhidulalam632?theme=tokyonight" alt="LeetCode Stats" width="48%" />
+  <a href="https://github.com/DevManTowhid">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=DevManTowhid&show_icons=true&theme=tokyonight&hide_border=true"
+      alt="GitHub Stats"
+      width="49%"
+    />
   </a>
-  <img src="https://github-readme-leetcode-stats.vercel.app/api?username=towhidulalam632&theme=tokyonight" alt="LeetCode Details" width="48%" />
-</p>
 
----
-### 🚀 Algorithm & Data Structure Journey
-
-I am actively sharpening my problem-solving skills to build scalable, efficient systems. You can follow my daily progress and review my accepted solutions in my dedicated submissions repository.
-
-<p align="center">
-  <a href="https://github.com/DevManTowhid/My-Leetcode-Submissions">
-    <img src="https://img.shields.io/badge/View_My-LeetCode_Submissions-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode Solutions" />
+  <a href="https://github.com/DevManTowhid">
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevManTowhid&layout=compact&theme=tokyonight&hide_border=true"
+      alt="Most Used Languages"
+      width="49%"
+    />
   </a>
 </p>
 
+<br>
+
+#### 📈 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=DevManTowhid&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Contribution Activity"
+    width="98%"
+  />
+</p>
+
+<br>
+
+#### 🏆 GitHub Achievements
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=DevManTowhid&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
+    alt="GitHub Trophies"
+    width="95%"
+  />
+</p>
+
+<br>
+
 ---
+
+### 💻 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/towhidulalam632/">
+    <img
+      src="https://leetcard.jacoblin.cool/towhidulalam632?theme=dark&ext=activity"
+      alt="LeetCode Stats and Recent Activity"
+      width="49%"
+    />
+  </a>
+
+  <a href="https://leetcode.com/u/towhidulalam632/">
+    <img
+      src="https://leetcard.jacoblin.cool/towhidulalam632?theme=dark&ext=heatmap"
+      alt="LeetCode Heatmap"
+      width="49%"
+    />
+  </a>
+</p>
+<br>
+
+
+
+### 🔗 Profiles
+
+<p align="center">
+
+  <a href="https://github.com/DevManTowhid">
+    <img
+      src="https://img.shields.io/badge/GitHub-DevManTowhid-181717?style=for-the-badge&logo=github"
+      alt="GitHub"
+    />
+  </a>
+
+  <a href="https://leetcode.com/u/towhidulalam632/">
+    <img
+      src="https://img.shields.io/badge/LeetCode-towhidulalam632-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"
+      alt="LeetCode"
+    />
+  </a>
+
+  <a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Towhidul%20Alam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
+
+</p>
+
+<p align="center">
+  <sub>Building • Learning • Solving • Researching</sub>
+</p>
 ---
 
 ## 📫 Connect with Me
