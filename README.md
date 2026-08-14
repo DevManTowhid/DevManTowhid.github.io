@@ -53,23 +53,25 @@
 
 ### 🐙 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DevManTowhid&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevManTowhid&layout=compact&theme=tokyonight" alt="Languages" width="48%" />
+  <!-- Switched to the actively maintained 'github-stats-extended' instance -->
+  <img src="https://github-stats-extended.vercel.app/api?username=DevManTowhid&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevManTowhid&layout=compact&theme=tokyonight" alt="Languages" width="48%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DevManTowhid&theme=tokyonight" alt="Streak" width="97%" />
+  <!-- Switched to the official 'demolab' instance (Heroku free tier is dead) -->
+  <img src="https://streak-stats.demolab.com/?user=DevManTowhid&theme=tokyonight" alt="Streak" width="97%" />
 </p>
 
 ### 💻 LeetCode Stats
 <p align="center">
   <a href="https://leetcode.com/u/DevManTowhid/">
-    <img src="https://leetcard.jacoblin.cool/towhidulalam632?theme=tokyonight" alt="LeetCode Stats" width="48%" />
+    <!-- Switched to reliable Next.js LeetCode endpoints -->
+    <img src="https://leetcode-status.vercel.app/api/card/towhidulalam632?theme=tokyonight" alt="LeetCode Stats" width="48%" />
   </a>
-  <img src="https://leetcode-stats-six.vercel.app/api?username=towhidulalam632&theme=tokyonight" alt="LeetCode Details" width="48%" />
+  <img src="https://github-readme-leetcode-stats.vercel.app/api?username=towhidulalam632&theme=tokyonight" alt="LeetCode Details" width="48%" />
 </p>
 
 ---
-
 ### 🚀 Algorithm & Data Structure Journey
 
 I am actively sharpening my problem-solving skills to build scalable, efficient systems. You can follow my daily progress and review my accepted solutions in my dedicated submissions repository.
