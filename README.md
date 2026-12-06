@@ -3,7 +3,7 @@
   <tr><th colspan="2" align="center" bgcolor="#eaf0fb">Md. Towhidul Alam</th></tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github.com/DevManTowhid.png" width="130" alt="Md. Towhidul Alam"><br>
+      <img src="my-pic.png" width="130" alt="Md. Towhidul Alam"><br>
       <i>AI Engineer</i>
     </td>
   </tr>
