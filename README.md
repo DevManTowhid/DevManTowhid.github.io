@@ -1,12 +1,30 @@
-<table width="100%">
-<tr>
-<td valign="top">
+<!-- ===================== INFOBOX (floats right) ===================== -->
+<table align="right" width="300">
+  <tr><th colspan="2" align="center" bgcolor="#eaf0fb">Md. Towhidul Alam</th></tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/DevManTowhid.png" width="130" alt="Md. Towhidul Alam"><br>
+      <i>AI Engineer</i>
+    </td>
+  </tr>
+  <tr><th align="left">Residence</th><td>Dhaka, Bangladesh</td></tr>
+  <tr><th align="left">Education</th><td>M.Sc. CSE, BUET (2026–present)<br>B.Sc. ECE, RUET (2022–2026)</td></tr>
+  <tr><th align="left">Focus</th><td>Python · Computer Vision · Backend</td></tr>
+  <tr><th align="left">Languages</th><td>Python, C++, JavaScript, TypeScript, SQL</td></tr>
+  <tr>
+    <td colspan="2" align="center">
+      <p align="center">
+        <a href="https://github.com/DevManTowhid" title="GitHub"><img src="https://img.shields.io/badge/%20%20%20%20-181717?style=flat&logo=github&logoColor=white" alt="GitHub" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/towhidulalam632/" title="LeetCode"><img src="https://img.shields.io/badge/%20%20%20%20-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:towhidulalam632@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/%20%20%20%20-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://devmantowhid.github.io/" title="Portfolio">🌐</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-# Md. Towhidul Alam
+### Md. Towhidul Alam
 
 **Md. Towhidul Alam** is an AI engineer based in Dhaka, Bangladesh. A graduate in Electrical and Computer Engineering from the **Rajshahi University of Engineering and Technology (RUET)**, he is currently pursuing an **M.Sc. Engg. in Computer Science and Engineering** at the **Bangladesh University of Engineering and Technology (BUET)**. He develops Python-based AI and computer-vision applications, document-processing pipelines and REST APIs.
 
-## Contents
+#### Contents
 
 <table>
   <tr>
@@ -27,35 +45,7 @@
   </tr>
 </table>
 
-</td>
-<td width="24"></td>
-<td valign="top" width="300">
-
-<!-- ===================== INFOBOX ===================== -->
-<table width="300">
-  <tr><th colspan="2" align="center" bgcolor="#eaf0fb">Md. Towhidul Alam</th></tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github.com/DevManTowhid.png" width="130" alt="Md. Towhidul Alam"><br>
-      <i>AI Engineer</i>
-    </td>
-  </tr>
-  <tr><th align="left">Residence</th><td>Dhaka, Bangladesh</td></tr>
-  <tr><th align="left">Education</th><td>M.Sc. CSE, BUET (2026–present)<br>B.Sc. ECE, RUET (2022–2026)</td></tr>
-  <tr><th align="left">Focus</th><td>Python · Computer Vision · Backend</td></tr>
-  <tr><th align="left">Languages</th><td>Python, C++, JavaScript, TypeScript, SQL</td></tr>
-  <tr>
-    <td colspan="2" align="center">
-      <p align="center">
-        <a href="https://github.com/DevManTowhid" title="GitHub"><img src="https://img.shields.io/badge/%20%20%20%20-181717?style=flat&logo=github&logoColor=white" alt="GitHub" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/" title="LinkedIn"><img src="https://img.shields.io/badge/%20%20%20%20-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/towhidulalam632/" title="LeetCode"><img src="https://img.shields.io/badge/%20%20%20%20-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:towhidulalam632@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/%20%20%20%20-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://devmantowhid.github.io/" title="Portfolio">🌐</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 ---
 
@@ -117,5 +107,5 @@ Completed structured training in AI for immersive technology.
 ## External links
 
 <p align="center">
-  <a href="https://github.com/DevManTowhid" title="GitHub"><img src="https://img.shields.io/badge/%20%20%20%20-181717?style=flat&logo=github&logoColor=white" alt="GitHub" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/" title="LinkedIn"><img src="https://img.shields.io/badge/%20%20%20%20-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/towhidulalam632/" title="LeetCode"><img src="https://img.shields.io/badge/%20%20%20%20-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:towhidulalam632@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/%20%20%20%20-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://devmantowhid.github.io/" title="Portfolio">🌐</a>
+  <a href="https://github.com/DevManTowhid" title="GitHub"><img src="https://img.shields.io/badge/%20%20%20%20-181717?style=flat&logo=github&logoColor=white" alt="GitHub" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/towhidulalam632/" title="LeetCode"><img src="https://img.shields.io/badge/%20%20%20%20-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:towhidulalam632@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/%20%20%20%20-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="32"></a>&nbsp;&nbsp;&nbsp;<a href="https://devmantowhid.github.io/" title="Portfolio">🌐</a>
 </p>
