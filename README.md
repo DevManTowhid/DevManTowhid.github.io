@@ -1,5 +1,5 @@
 <!-- ===================== INFOBOX (floats right) ===================== -->
-<table align="right" width="300">
+<table align="right" width="300" style="float:right; width:300px; margin:0 0 16px 24px;">
   <tr><th colspan="2" align="center" bgcolor="#eaf0fb">Md. Towhidul Alam</th></tr>
   <tr>
     <td colspan="2" align="center">
@@ -13,7 +13,7 @@
   <tr><th align="left">Languages</th><td>Python, C++, JavaScript, TypeScript, SQL</td></tr>
   <tr>
     <td colspan="2" align="center">
-      <p align="center">
+      <p align="center" style="margin:4px 0;">
         <a href="https://github.com/DevManTowhid" title="GitHub"><img src="https://img.shields.io/badge/%20%20%20%20-181717?style=flat&logo=github&logoColor=white" alt="GitHub" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/md-towhidul-alam-59b5b8302/" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/towhidulalam632/" title="LeetCode"><img src="https://img.shields.io/badge/%20%20%20%20-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:towhidulalam632@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/%20%20%20%20-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" height="28"></a>&nbsp;&nbsp;&nbsp;<a href="https://devmantowhid.github.io/" title="Portfolio">🌐</a>
       </p>
     </td>
@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-<br clear="right">
+<br clear="all" style="clear:both;">
 
 ---
 
